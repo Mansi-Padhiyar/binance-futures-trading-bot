@@ -1,0 +1,22 @@
+2026-02-22 22:38:14,457 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:38:14,457 - ERROR - Order failed: API Secret required for private endpoints
+2026-02-22 22:39:35,474 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:39:35,485 - ERROR - Order failed: API Secret required for private endpoints
+2026-02-22 22:39:57,615 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:39:57,616 - ERROR - Order failed: API Secret required for private endpoints
+2026-02-22 22:43:01,940 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:43:01,941 - ERROR - Order failed: API Secret required for private endpoints
+2026-02-22 22:50:38,728 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:50:40,384 - INFO - Order Response: {}
+2026-02-22 22:52:53,363 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:52:54,524 - INFO - Order Response: {}
+2026-02-22 22:54:56,494 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:54:58,322 - INFO - Order Response: {}
+2026-02-22 22:55:28,897 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:55:30,047 - INFO - Order Response: {}
+2026-02-22 22:57:05,942 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.001, None
+2026-02-22 22:57:07,122 - ERROR - Order failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-22 22:58:29,120 - INFO - Placing order: BTCUSDT, BUY, MARKET, 0.002, None
+2026-02-22 22:58:30,110 - INFO - Order Response: {'orderId': 12468754604, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJf753251ec613fa1708bb31', 'price': '0.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'MARKET', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'MARKET', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771781309421}
+2026-02-22 22:59:42,010 - INFO - Placing order: BTCUSDT, SELL, LIMIT, 0.002, 70000
+2026-02-22 22:59:42,645 - INFO - Order Response: {'orderId': 12468777590, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ9ec882a5d26c1ac640f38a', 'price': '70000.00', 'avgPrice': '0.00', 'origQty': '0.002', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'SELL', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1771781382011}
