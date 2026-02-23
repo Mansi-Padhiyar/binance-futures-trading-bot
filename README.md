@@ -26,4 +26,14 @@ A simple CLI-based Binance Futures Trading Bot built using Python.
    API_SECRET=your_api_secret
 
 6. Run:
-   python cli.py --symbol BTCUSDT --side BUY --type MARKET --quantity 0.002
+   python main.py
+
+## Future Improvements
+
+Add Stop-Loss & Take-Profit
+
+Add WebSocket for real-time data
+
+Build Web-based Dashboard
+
+Docker containerization
